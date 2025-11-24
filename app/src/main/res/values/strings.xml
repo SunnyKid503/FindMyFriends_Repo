@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Find_My_Friends</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Send Message</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_maps">MapsActivity</string>
+</resources>
